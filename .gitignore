@@ -3,3 +3,5 @@ input*
 simple*
 sample*
 .vscode
+.elixir_ls
+*.dSym
