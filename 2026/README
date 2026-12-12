@@ -1,0 +1,17 @@
+For 2026 we're doing top 12 languages in ascending order, skipping family repeats (the Cs)
+and languages languages that aren't 'full' languages, according to my own arbitrary rules.
+
+12. Lua
+11. Assembly
+10. PHP
+ 9. Zig
+ 8. Powershell
+ 7. Kotlin
+ 6. C
+ 5. Go
+ 4. Bash
+ 3. Rust
+ 2. Typescript
+ 1. Python
+
+This skips C++, C#, Java, HTML/CSS, and Javascript
